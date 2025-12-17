@@ -1,0 +1,10 @@
+basic.forever(function on_forever() {
+    motor.stepperDegree_42(motor.Steppers.M1_M2, motor.Dir.CW, 180)
+    basic.pause(2000)
+    motor.stepperDegree_42(motor.Steppers.M1_M2, motor.Dir.CCW, 180)
+    basic.pause(2000)
+    motor.stepperTurn_42(motor.Steppers.M1_M2, motor.Dir.CW, 3)
+    basic.pause(2000)
+    motor.stepperTurn_42(motor.Steppers.M1_M2, motor.Dir.CCW, 3)
+    basic.pause(2000)
+})
